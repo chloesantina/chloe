@@ -1,0 +1,35 @@
+body {
+	background-color:#FF7DBE;
+	font-family: montserrat, playfair display;
+}
+
+h1 {
+	color:white;
+	text-align: center; 
+}
+
+h4 {
+	text-align: center;
+}
+
+body {
+	background-color: lightblue;
+
+div {
+	display: flex;
+	background-color: lavender;
+	width: 1000px;	
+	margin: 0 auto;
+	padding: 20px;
+	border-radius: 15px;
+}
+
+button {
+	display: block;
+	margin: 40px auto;
+	padding: 10px
+	border-radius: 50pX;
+	backround-color: lavender;
+	color: #B3A5F9;
+	cursor: pointer;
+}

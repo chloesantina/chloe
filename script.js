@@ -1,0 +1,3 @@
+function toseeMe() {
+	alert("HELLOOOOO");
+}
